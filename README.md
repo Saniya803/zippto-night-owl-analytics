@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Zippto Night Owl Analytics
 
 ## Business Problem
@@ -23,3 +24,7 @@ Python, Pandas, NumPy, DuckDB, SQL, SciPy, Statsmodels, Plotly and Streamlit.
 ## Project Status
 
 Under development — India AI Open, Round 2, Data Analyst (Gen AI).
+=======
+# zippto-night-owl-analytics
+End-to-end quick-commerce analytics project evaluating night delivery profitability, customer behaviour, A/B experiment effectiveness and demand forecasting using Python, SQL and Streamlit.
+>>>>>>> 3f79f15252877c5e5e9ffed279c41ac6106962d8
