@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+
+# Local agent tooling
+.github/modernize/
+
+# Raw dataset
+data/raw/
+
+# Local database
+*.duckdb
+*.duckdb.wal
+
+# Operating system files
+.DS_Store
+Thumbs.db
