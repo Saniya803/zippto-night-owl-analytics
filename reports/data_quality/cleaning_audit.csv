@@ -1,0 +1,15 @@
+issue,rows_affected,before_rows,after_rows,fix
+UTC timestamps (raw),102224,340249,340249,Convert Z-suffixed UTC timestamps to Asia/Kolkata; app timestamps already IST
+Test flags (raw),917,340249,340249,Raw diagnostic before deduplication; not an additional removal
+City spelling (raw),102359,340249,340249,Standardize 13 labels to 4 canonical cities
+Exact duplicate rows,1133,340249,339116,Drop identical rows
+Additional duplicate IDs,2569,339116,336547,"After city/IST normalization, identical business events share raw order_id"
+All duplicates removed,3702,340249,336547,"Exact plus equivalent ID duplicates; subtotal, not an additional removal"
+Test orders after deduplication,900,336547,335647,Exclude test flag or test ID prefix
+Cancelled orders,8661,335647,326986,Exclude cancellations
+Refund rows,10005,326986,316981,"Keep in separate linked table, never count as delivered orders"
+Missing promo codes (raw),280899,340249,340249,No promotion recorded; preserve nulls instead of imputing
+Missing delivery duration (raw),18921,340249,340249,Expected on cancelled/refunded events; validate delivered records separately
+Delivered missing durations,0,316981,316981,Validated no missing durations
+Unmatched refund IDs,0,316981,316981,Every -R refund links to a delivered original
+Delivered orders (final),316981,316981,316981,One unique delivered order per row
