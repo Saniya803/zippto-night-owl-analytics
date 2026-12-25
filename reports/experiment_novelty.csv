@@ -1,0 +1,2 @@
+metric,unit,free_delivery,control,difference,lift_pct,ci_low,ci_high,p_value
+Change in effect: last 2 vs first 2 weeks,orders/user/week,-0.01827187411129017,0.003923069562721271,-0.02219494367401144,,-0.027894384838572123,-0.016495502509450755,2.298983653882529e-14
