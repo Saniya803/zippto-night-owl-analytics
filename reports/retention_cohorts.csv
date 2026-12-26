@@ -1,0 +1,193 @@
+group,cohort_week,weeks_since_first,cohort_users,returning_users,retention_pct,observable
+All night users,9,0,3191,3191.0,100.0,True
+All night users,9,1,3191,1086.0,34.03321842682545,True
+All night users,9,2,3191,1059.0,33.18708868693199,True
+All night users,9,3,3191,1016.0,31.83954873080539,True
+All night users,9,4,3191,1007.0,31.55750548417424,True
+All night users,9,5,3191,1030.0,32.2782826700094,True
+All night users,9,6,3191,1006.0,31.52616734565967,True
+All night users,9,7,3191,1015.0,31.808210592290816,True
+All night users,10,0,2042,2042.0,100.0,True
+All night users,10,1,2042,647.0,31.68462291870715,True
+All night users,10,2,2042,669.0,32.76199804113614,True
+All night users,10,3,2042,642.0,31.439764936336925,True
+All night users,10,4,2042,678.0,33.202742409402546,True
+All night users,10,5,2042,620.0,30.362389813907935,True
+All night users,10,6,2042,667.0,32.66405484818805,True
+All night users,10,7,2042,,,False
+All night users,11,0,1393,1393.0,100.0,True
+All night users,11,1,1393,434.0,31.155778894472363,True
+All night users,11,2,1393,421.0,30.22254127781766,True
+All night users,11,3,1393,456.0,32.73510409188801,True
+All night users,11,4,1393,410.0,29.432878679109834,True
+All night users,11,5,1393,445.0,31.945441493180187,True
+All night users,11,6,1393,,,False
+All night users,11,7,1393,,,False
+All night users,12,0,870,870.0,100.0,True
+All night users,12,1,870,289.0,33.2183908045977,True
+All night users,12,2,870,274.0,31.49425287356322,True
+All night users,12,3,870,280.0,32.18390804597701,True
+All night users,12,4,870,264.0,30.344827586206897,True
+All night users,12,5,870,,,False
+All night users,12,6,870,,,False
+All night users,12,7,870,,,False
+All night users,13,0,602,602.0,100.0,True
+All night users,13,1,602,187.0,31.06312292358804,True
+All night users,13,2,602,194.0,32.22591362126246,True
+All night users,13,3,602,188.0,31.229235880398672,True
+All night users,13,4,602,,,False
+All night users,13,5,602,,,False
+All night users,13,6,602,,,False
+All night users,13,7,602,,,False
+All night users,14,0,406,406.0,100.0,True
+All night users,14,1,406,133.0,32.758620689655174,True
+All night users,14,2,406,111.0,27.339901477832512,True
+All night users,14,3,406,,,False
+All night users,14,4,406,,,False
+All night users,14,5,406,,,False
+All night users,14,6,406,,,False
+All night users,14,7,406,,,False
+All night users,15,0,289,289.0,100.0,True
+All night users,15,1,289,94.0,32.52595155709343,True
+All night users,15,2,289,,,False
+All night users,15,3,289,,,False
+All night users,15,4,289,,,False
+All night users,15,5,289,,,False
+All night users,15,6,289,,,False
+All night users,15,7,289,,,False
+All night users,16,0,175,175.0,100.0,True
+All night users,16,1,175,,,False
+All night users,16,2,175,,,False
+All night users,16,3,175,,,False
+All night users,16,4,175,,,False
+All night users,16,5,175,,,False
+All night users,16,6,175,,,False
+All night users,16,7,175,,,False
+control,9,0,1382,1382.0,100.0,True
+control,9,1,1382,431.0,31.18668596237337,True
+control,9,2,1382,447.0,32.34442836468886,True
+control,9,3,1382,408.0,29.52243125904486,True
+control,9,4,1382,421.0,30.463096960926194,True
+control,9,5,1382,416.0,30.101302460202604,True
+control,9,6,1382,427.0,30.8972503617945,True
+control,9,7,1382,463.0,33.502170767004344,True
+control,10,0,979,979.0,100.0,True
+control,10,1,979,299.0,30.541368743615934,True
+control,10,2,979,312.0,31.869254341164453,True
+control,10,3,979,286.0,29.213483146067414,True
+control,10,4,979,308.0,31.46067415730337,True
+control,10,5,979,293.0,29.928498467824312,True
+control,10,6,979,323.0,32.992849846782434,True
+control,10,7,979,,,False
+control,11,0,735,735.0,100.0,True
+control,11,1,735,216.0,29.387755102040817,True
+control,11,2,735,203.0,27.61904761904762,True
+control,11,3,735,241.0,32.7891156462585,True
+control,11,4,735,208.0,28.299319727891156,True
+control,11,5,735,249.0,33.87755102040816,True
+control,11,6,735,,,False
+control,11,7,735,,,False
+control,12,0,474,474.0,100.0,True
+control,12,1,474,146.0,30.80168776371308,True
+control,12,2,474,140.0,29.535864978902953,True
+control,12,3,474,139.0,29.324894514767934,True
+control,12,4,474,143.0,30.168776371308017,True
+control,12,5,474,,,False
+control,12,6,474,,,False
+control,12,7,474,,,False
+control,13,0,362,362.0,100.0,True
+control,13,1,362,102.0,28.176795580110497,True
+control,13,2,362,117.0,32.32044198895028,True
+control,13,3,362,103.0,28.45303867403315,True
+control,13,4,362,,,False
+control,13,5,362,,,False
+control,13,6,362,,,False
+control,13,7,362,,,False
+control,14,0,233,233.0,100.0,True
+control,14,1,233,71.0,30.472103004291846,True
+control,14,2,233,62.0,26.609442060085836,True
+control,14,3,233,,,False
+control,14,4,233,,,False
+control,14,5,233,,,False
+control,14,6,233,,,False
+control,14,7,233,,,False
+control,15,0,160,160.0,100.0,True
+control,15,1,160,54.0,33.75,True
+control,15,2,160,,,False
+control,15,3,160,,,False
+control,15,4,160,,,False
+control,15,5,160,,,False
+control,15,6,160,,,False
+control,15,7,160,,,False
+control,16,0,101,101.0,100.0,True
+control,16,1,101,,,False
+control,16,2,101,,,False
+control,16,3,101,,,False
+control,16,4,101,,,False
+control,16,5,101,,,False
+control,16,6,101,,,False
+control,16,7,101,,,False
+free_delivery,9,0,1809,1809.0,100.0,True
+free_delivery,9,1,1809,655.0,36.20784964068546,True
+free_delivery,9,2,1809,612.0,33.830845771144276,True
+free_delivery,9,3,1809,608.0,33.609729132117195,True
+free_delivery,9,4,1809,586.0,32.393587617468214,True
+free_delivery,9,5,1809,614.0,33.94140409065782,True
+free_delivery,9,6,1809,579.0,32.00663349917081,True
+free_delivery,9,7,1809,552.0,30.514096185737976,True
+free_delivery,10,0,1063,1063.0,100.0,True
+free_delivery,10,1,1063,348.0,32.737535277516464,True
+free_delivery,10,2,1063,357.0,33.584195672624645,True
+free_delivery,10,3,1063,356.0,33.49012229539041,True
+free_delivery,10,4,1063,370.0,34.8071495766698,True
+free_delivery,10,5,1063,327.0,30.761994355597366,True
+free_delivery,10,6,1063,344.0,32.36124176857949,True
+free_delivery,10,7,1063,,,False
+free_delivery,11,0,658,658.0,100.0,True
+free_delivery,11,1,658,218.0,33.130699088145896,True
+free_delivery,11,2,658,218.0,33.130699088145896,True
+free_delivery,11,3,658,215.0,32.67477203647417,True
+free_delivery,11,4,658,202.0,30.699088145896656,True
+free_delivery,11,5,658,196.0,29.78723404255319,True
+free_delivery,11,6,658,,,False
+free_delivery,11,7,658,,,False
+free_delivery,12,0,396,396.0,100.0,True
+free_delivery,12,1,396,143.0,36.111111111111114,True
+free_delivery,12,2,396,134.0,33.83838383838384,True
+free_delivery,12,3,396,141.0,35.60606060606061,True
+free_delivery,12,4,396,121.0,30.555555555555557,True
+free_delivery,12,5,396,,,False
+free_delivery,12,6,396,,,False
+free_delivery,12,7,396,,,False
+free_delivery,13,0,240,240.0,100.0,True
+free_delivery,13,1,240,85.0,35.416666666666664,True
+free_delivery,13,2,240,77.0,32.083333333333336,True
+free_delivery,13,3,240,85.0,35.416666666666664,True
+free_delivery,13,4,240,,,False
+free_delivery,13,5,240,,,False
+free_delivery,13,6,240,,,False
+free_delivery,13,7,240,,,False
+free_delivery,14,0,173,173.0,100.0,True
+free_delivery,14,1,173,62.0,35.83815028901734,True
+free_delivery,14,2,173,49.0,28.32369942196532,True
+free_delivery,14,3,173,,,False
+free_delivery,14,4,173,,,False
+free_delivery,14,5,173,,,False
+free_delivery,14,6,173,,,False
+free_delivery,14,7,173,,,False
+free_delivery,15,0,129,129.0,100.0,True
+free_delivery,15,1,129,40.0,31.007751937984494,True
+free_delivery,15,2,129,,,False
+free_delivery,15,3,129,,,False
+free_delivery,15,4,129,,,False
+free_delivery,15,5,129,,,False
+free_delivery,15,6,129,,,False
+free_delivery,15,7,129,,,False
+free_delivery,16,0,74,74.0,100.0,True
+free_delivery,16,1,74,,,False
+free_delivery,16,2,74,,,False
+free_delivery,16,3,74,,,False
+free_delivery,16,4,74,,,False
+free_delivery,16,5,74,,,False
+free_delivery,16,6,74,,,False
+free_delivery,16,7,74,,,False

@@ -1,0 +1,121 @@
+{
+  "Q1": [
+    {
+      "delivered_orders": 316981
+    }
+  ],
+  "Q2": [
+    {
+      "city": "Bengaluru",
+      "net_gmv_inr": 32123771.74,
+      "city_rank": 1
+    },
+    {
+      "city": "Mumbai",
+      "net_gmv_inr": 29164027.49,
+      "city_rank": 2
+    },
+    {
+      "city": "Gurugram",
+      "net_gmv_inr": 17017372.66,
+      "city_rank": 3
+    },
+    {
+      "city": "Hyderabad",
+      "net_gmv_inr": 16815852.52,
+      "city_rank": 4
+    }
+  ],
+  "Q3": [
+    {
+      "total_orders": 173726,
+      "night_orders": 29343.0,
+      "night_share_pct": 16.8904
+    }
+  ],
+  "Q4": [
+    {
+      "period": "Day",
+      "aov_inr": 575.3
+    },
+    {
+      "period": "Night",
+      "aov_inr": 475.08
+    }
+  ],
+  "Q5": [
+    {
+      "period": "Day",
+      "on_time_pct": 66.584
+    },
+    {
+      "period": "Night",
+      "on_time_pct": 80.3122
+    }
+  ],
+  "Q6": [
+    {
+      "period": "Day",
+      "orders": 144383,
+      "net_revenue_inr": 20067264.76,
+      "rider_packaging_inr": 6036951.0,
+      "store_cost_inr": 0.0,
+      "contribution_per_order_inr": 97.17
+    },
+    {
+      "period": "Night",
+      "orders": 29343,
+      "net_revenue_inr": 3336581.57,
+      "rider_packaging_inr": 1907295.0,
+      "store_cost_inr": 2060800.0,
+      "contribution_per_order_inr": -21.52
+    }
+  ],
+  "Q7": [
+    {
+      "city": "Hyderabad",
+      "orders": 5061,
+      "cm_per_order_inr": -52.14
+    }
+  ],
+  "Q8": [
+    {
+      "night_customers": 8968,
+      "repeat_customers": 7687.0,
+      "night_repeat_pct": 85.7159
+    }
+  ],
+  "Q9": [
+    {
+      "period": "Day",
+      "refunded_gmv_inr": 1503782.75,
+      "refund_rate_pct": 1.8104
+    },
+    {
+      "period": "Night",
+      "refunded_gmv_inr": 378998.28,
+      "refund_rate_pct": 2.7188
+    }
+  ],
+  "Q10": [
+    {
+      "duplicates_removed": 3702
+    }
+  ],
+  "Q11": [
+    {
+      "raw_utc_rows": 102224
+    }
+  ],
+  "Q12": [
+    {
+      "free_users": 21098,
+      "control_users": 20902,
+      "free_orders": 15754.0,
+      "control_orders": 13589.0,
+      "free_orders_per_user": 0.746706,
+      "control_orders_per_user": 0.650129,
+      "lift_pct": 14.855
+    }
+  ]
+}

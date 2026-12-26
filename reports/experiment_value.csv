@@ -1,0 +1,5 @@
+metric,estimate,ci_low,ci_high,unit
+Incremental night orders per assigned user,0.0965766746539306,0.06696033469292803,0.12619301461493318,orders/user
+Incremental variable margin per assigned user,-12.47738668190679,-14.155426942734985,-10.799346421078594,INR/user
+Estimated incremental orders at treatment population size,2037.574681848628,1412.7291413513956,2662.42022234586,orders
+Estimated incremental variable margin at treatment population size,-263247.9042148694,-298651.1976378227,-227844.61079191617,INR

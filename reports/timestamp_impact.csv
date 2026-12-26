@@ -1,0 +1,6 @@
+metric,count
+Retained delivered timestamps,316981
+Night/day classification would change,15602
+Launch inclusion would change,171
+Day to night after normalization,8835
+Night to day after normalization,6767
